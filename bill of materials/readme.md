@@ -36,23 +36,22 @@
 | 15 | Male header 1x11 (J8) | Sensorheader (onderkant PCB) | Nieuw | €0,30 | 1 | €0,30 |
 | 16 | AO3401A (Q1) | P-MOSFET ompoolbeveiliging, SOT-23 | Nieuw | €0,20 | 1 | €0,20 |
 | 17 | Elco 220 µF 16 V (C1) | Buffercondensator motorvoeding | Nieuw | €0,30 | 1 | €0,30 |
-| 18 | Condensator 100 nF 1206 (C2) | Ontkoppeling DRV8833 | Nieuw | €0,10 | 1 | €0,10 |
-| 19 | Weerstand 1 kΩ 1206 (R1, R6) | Spanningsdeler HC-08 RX / power-LED | Nieuw | €0,05 | 2 | €0,10 |
-| 20 | Weerstand 2 kΩ 1206 (R2) | Spanningsdeler HC-08 RX (2,2 kΩ ok) | Nieuw | €0,05 | 1 | €0,05 |
-| 21 | Weerstand 10 kΩ 1206 (R3, R7) | Pull-down startknop / gate MOSFET | Nieuw | €0,05 | 2 | €0,10 |
-| 22 | Weerstand 470 Ω 1206 (R4, R5) | Koplamp-LED's | Nieuw | €0,05 | 2 | €0,10 |
-| 23 | LED 1206 rood/wit (D1, D2) | Koplampen (D13 / D4) | Nieuw | €0,15 | 2 | €0,30 |
-| 24 | LED 1206 groen (D3) | Power-LED | Nieuw | €0,15 | 1 | €0,15 |
-| 25 | Drukknop 6x6 mm THT (SW1) | Startknop (D3) | Nieuw | €0,20 | 1 | €0,20 |
-| 26 | Wipschakelaar KCD11 (J10) | AAN/UIT-schakelaar | Nieuw | €0,50 | 1 | €0,50 |
-| 27 | Dupont kabel F-F | 11-draads kabel sensor naar J8 | Nieuw | €2,00 | 1 | €2,00 |
-| 28 | M3 afstandsbus 20 mm | Sensorbevestiging | Nieuw | €0,25 | 2 | €0,50 |
-| 29 | M3 nylon schroef 6 mm + ring | Glijders onder de sensor | Nieuw | €0,15 | 2 | €0,30 |
-| 30 | M3 schroef 8 mm | Achterframe voorkant | Nieuw | €0,10 | 2 | €0,20 |
-| 31 | M3 schroef 16 mm | Batterijhouder → PCB → achterframe | Nieuw | €0,10 | 2 | €0,20 |
-| 32 | M3 schroef 10 mm | Achtervleugel → achterframe | Nieuw | €0,10 | 2 | €0,20 |
-| 33 | M3 moer | Moeren | Nieuw | €0,05 | 6 | €0,30 |
-| 34 | M1.6 schroef 4 mm | N20-tandwielkast aan frame (optioneel) | Nieuw | €0,10 | 4 | €0,40 |
-| 35 | Achterframe (3D-print) | N20-motorhouder, PLA/PETG | Nieuw | €1,50 | 1 | €1,50 |
-| 36 | Achtervleugel (3D-print) | Spoiler, PLA/PETG | Nieuw | €1,00 | 1 | €1,00 |
-| **Totaal** | | Zonder verzendkosten | | | | **€85,05** |
+| 18 | Weerstand 1 kΩ 1206 (R1, R6) | Spanningsdeler HC-08 RX / power-LED | Nieuw | €0,05 | 2 | €0,10 |
+| 19 | Weerstand 2 kΩ 1206 (R2) | Spanningsdeler HC-08 RX (2,2 kΩ ok) | Nieuw | €0,05 | 1 | €0,05 |
+| 20 | Weerstand 10 kΩ 1206 (R3, R7) | Pull-down startknop / gate MOSFET | Nieuw | €0,05 | 2 | €0,10 |
+| 21 | Weerstand 470 Ω 1206 (R4, R5) | Koplamp-LED's | Nieuw | €0,05 | 2 | €0,10 |
+| 22 | LED 1206 rood/wit (D1, D2) | Koplampen (D13 / D4) | Nieuw | €0,15 | 2 | €0,30 |
+| 23 | LED 1206 groen (D3) | Power-LED | Nieuw | €0,15 | 1 | €0,15 |
+| 24 | Drukknop 6x6 mm THT (SW1) | Startknop (D3) | Nieuw | €0,20 | 1 | €0,20 |
+| 25 | Wipschakelaar KCD11 (J10) | AAN/UIT-schakelaar | Nieuw | €0,50 | 1 | €0,50 |
+| 26 | Dupont kabel F-F | 11-draads kabel sensor naar J8 | Nieuw | €2,00 | 1 | €2,00 |
+| 27 | M3 afstandsbus 20 mm | Sensorbevestiging | Nieuw | €0,25 | 2 | €0,50 |
+| 28 | M3 nylon schroef 6 mm + ring | Glijders onder de sensor | Nieuw | €0,15 | 2 | €0,30 |
+| 29 | M3 schroef 8 mm | Achterframe voorkant | Nieuw | €0,10 | 2 | €0,20 |
+| 30 | M3 schroef 16 mm | Batterijhouder → PCB → achterframe | Nieuw | €0,10 | 2 | €0,20 |
+| 31 | M3 schroef 10 mm | Achtervleugel → achterframe | Nieuw | €0,10 | 2 | €0,20 |
+| 32 | M3 moer | Moeren | Nieuw | €0,05 | 6 | €0,30 |
+| 33 | M1.6 schroef 4 mm | N20-tandwielkast aan frame (optioneel) | Nieuw | €0,10 | 4 | €0,40 |
+| 34 | Achterframe (3D-print) | N20-motorhouder, PLA/PETG | Nieuw | €1,50 | 1 | €1,50 |
+| 35 | Achtervleugel (3D-print) | Spoiler, PLA/PETG | Nieuw | €1,00 | 1 | €1,00 |
+| **Totaal** | | Zonder verzendkosten | | | | **€84,95** |
