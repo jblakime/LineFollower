@@ -1,6 +1,6 @@
 # Instructable – LF-01 Line Follower
 
-Stappenplan om de LF-01 na te bouwen, vertrekkend van de bill of materials (BOM) en de technische tekeningen. Alle bestanden (BOM, Gerbers, KiCad-project, STL/STEP-bestanden en code) staan in `LF-01_line_follower.zip`. De pinmap, schroevenlijst en printinstellingen staan in `README.md`.
+Stappenplan om de LF-01 na te bouwen, vertrekkend van de bill of materials (BOM) en de technische tekeningen. Alle bestanden (BOM, Gerbers, KiCad-project, STL/STEP-bestanden en code) staan in `LF-01_line_follower.zip`.
 
 ## Inhoud
 
