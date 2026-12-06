@@ -1,0 +1,26 @@
+Ref,Qty,Part,Value / spec,Footprint,Note
+J1 J2,2,Female header 1x15,2.54 mm,PinSocket_1x15_P2.54mm,Arduino Nano socket
+J3 J4,2,Female header 1x06,2.54 mm,PinSocket_1x06_P2.54mm,DRV8833 module socket (rows 15.24 mm apart)
+J5,1,Female header 1x04,2.54 mm,PinSocket_1x04_P2.54mm,HC-08 stands upright in it
+J8,1,Male header 1x11,2.54 mm,PinHeader_1x11_P2.54mm,Mount on the BOTTOM side; ribbon to the sensor
+J6 J7,2,Male header 1x02 or solder wires,2.54 mm,PinHeader_1x02_P2.54mm,Motor M1 / M2
+J9,1,JST-XH 2-pin vertical,B2B-XH-A,JST_XH_B2B-XH-A_1x02,Battery input (crimp an XH plug on the holder leads)
+J10,1,2 pads for your ON/OFF switch,,PinHeader_1x02_P2.54mm,Bridge with a wire if no switch
+Q1,1,P-MOSFET,AO3401A (SOT-23) 30 V 4 A,SOT-23,Reverse polarity protection
+C1,1,Electrolytic capacitor,220 uF 16 V 6.3 mm,CP_Radial_D6.3mm_P2.50mm,Motor bulk cap. Mind the + mark
+C2,1,Ceramic capacitor,100 nF 50 V,1206,
+R1,1,Resistor,1 k,1206,HC-08 RX divider
+R2,1,Resistor,2 k (2.2 k ok),1206,HC-08 RX divider
+R3 R7,2,Resistor,10 k,1206,Button pull-down / FET gate
+R4 R5,2,Resistor,470 R,1206,Headlight LEDs
+R6,1,Resistor,1 k,1206,Power LED
+D1 D2,2,LED,1206 (red / blue or white),LED_1206,Headlights on D13 / D7
+D3,1,LED,1206 green,LED_1206,Power
+SW1,1,Tactile switch 6x6 mm THT,,SW_PUSH_6mm,START (D3)
+-,2,M3 standoff,20 mm (nylon or brass),,Sensor
+-,2,M3 nylon pan head screw + washer,6 mm,,Sensor skids underneath
+-,2,M3 screw,8 mm,,Rear frame front holes
+-,2,M3 screw,16 mm,,Battery holder -> PCB -> rear frame
+-,2,M3 screw,10 mm,,Rear wing -> rear frame
+-,6,M3 nut,,,
+-,4,M1.6 screw,4 mm,,Optional: N20 gearbox face to the frame wall
