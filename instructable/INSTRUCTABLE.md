@@ -1,6 +1,6 @@
 # Instructable – LF-01 Line Follower
 
-Stappenplan om de LF-01 na te bouwen, vertrekkend van de bill of materials (BOM) en de technische tekeningen. Alle bestanden (BOM, Gerbers, KiCad-project, STL/STEP-bestanden en code) staan in `LF-01_line_follower.zip`.
+Stappenplan om de LF-01 na te bouwen, vertrekkend van de bill of materials (BOM) en de technische tekeningen. Alle bestanden (BOM, Gerbers, KiCad-project, STL/STEP-bestanden en code) staan in `LF-01_line_follower.zip(2)`.
 
 ## Inhoud
 
@@ -77,7 +77,7 @@ Print het achterframe (motorhouders + batterijhouderbevestiging) en de spoiler. 
 ## Stap 8 – Code compileren en uploaden
 
 1. Installeer de [Arduino IDE](https://www.arduino.cc/en/software) (2.x).
-2. Zet `line_follower_pid.ino` in een map met dezelfde naam (`line_follower_pid/`) en open het bestand.
+2. Zet `line_follower_pidpcb.ino` in een map met dezelfde naam (`line_follower_pidpcp/`) en open het bestand.
 3. Kies **Tools → Board → Arduino Nano** en **Processor → ATmega328P**. Lukt het uploaden niet, kies dan **ATmega328P (Old Bootloader)**.
 4. Verbind de Nano via USB, kies de juiste COM-poort en klik op **Upload**.
 5. De HC-08 zit op D11/D12 (SoftwareSerial) en mag dus ingeplugd blijven tijdens het uploaden.
